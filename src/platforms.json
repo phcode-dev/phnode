@@ -5,6 +5,10 @@
       "arch": "x64"
     },
     {
+      "platform": "win",
+      "arch": "arm64"
+    },
+    {
       "platform": "linux",
       "arch": "x64"
     },
